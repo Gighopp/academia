@@ -4,7 +4,8 @@
 (function () {
   var GUIAS = [
     { n: "01", slug: "verosimilitud", t: "Verosimilitud aplicada a la publicidad", d: "Las 10 leyes para que te crean." },
-    { n: "02", slug: "cliente-personaje", t: "El cliente es el personaje", d: "Construye a tu cliente como un personaje de novela." }
+    { n: "02", slug: "cliente-personaje", t: "El cliente es el personaje", d: "Construye a tu cliente como un personaje de novela." },
+    { n: "03", slug: "niveles", t: "Los 5 niveles de conciencia", d: "Qué decirle a tu cliente según lo que ya sabe." }
   ];
 
   var path = location.pathname.replace(/\/index\.html$/, "/");
